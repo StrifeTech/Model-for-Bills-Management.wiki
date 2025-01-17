@@ -1,9 +1,5 @@
 # Specificația de Business a Modulului de Management al Facturilor
 
-**Data ultimei actualizări:** 2024-10-27
-
-**Versiunea:** 1.0
-
 ## Cuprins
 
 *   [Rezumat](#rezumat)
@@ -84,13 +80,7 @@ Acest document acoperă funcționalitățile de management al facturilor emise �
 
 Modulul de management al facturilor este integrat cu alte module cheie ale aplicației, precum e-Factura, managementul încasărilor, raportări contabile, managementul plăților și capturi facturi primite. Diagrama [Qlarp-arhitectura.drawio](Qlarp-arhitectura.drawio) oferă o reprezentare vizuală a acestor dependențe.
 
-Absolut! Iată versiunea extinsă și detaliată a secțiunilor 3 (Cerințe funcționale) și 4 (Cerințe non-funcționale), cu exemple concrete și criterii de acceptare mai precise, pentru a oferi o imagine completă a specificației de business:
-
-Markdown
-
 # Specificația de Business a Modulului de Management al Facturilor
-
-...(Restul documentului rămâne la fel ca în versiunea anterioară)...
 
 ## 3. Cerințe funcționale
 
